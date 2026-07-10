@@ -44,22 +44,6 @@ This project demonstrates the use of:
 
 ---
 
-##  Project Structure
-
-```
-CodeAlpha_Project/
-│
-├── netscan.py
-├── README.md
-├── LICENSE
-└── screenshots/
-    ├── scan.png
-    ├── help.png
-    └── custom_scan.png
-```
-
----
-
 ##  Installation
 
 Clone the repository:
@@ -88,14 +72,14 @@ python3 netscan.py
 
 ---
 
-## 💻 Usage
+##  Usage
 
 ### Scan the current network
 
 ```bash
 python3 netscan.py
 ```
-
+![Project Example Output](screenshots/1.png)
 Example Output
 
 ```text
@@ -114,16 +98,15 @@ Online hosts:
 ```bash
 python3 netscan.py 10.0.2.0/24
 ```
-
+![Project Example Output](screenshots/2.png)
 ---
 
 ### Display help
 
-```bash
-python3 netscan.py --help
-```
-
+![Project Example Output](screenshots/3.png)
 ---
+
+
 
 ## 🔄 Project Workflow
 
