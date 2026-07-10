@@ -159,34 +159,48 @@ def show_help():
 # MAIN
 # =================================================================================================================
 def main():
-   
-    args = sys.argv[1:]                                                       
+    print_app_name()
+
+    args = sys.argv[1:]
+
     if not args:
         try:
-            network = parse_network()                                          
+            network = parse_network()
         except Exception as e:
             print(f"Error: {e}")
             show_help()
             return
+
     elif args[0] in ['-h', '--help']:
-        show_help()                                                            
+        show_help()
+        return
+
     elif len(args) == 1:
         try:
-            network = parse_network(args[0])                                  
+            network = parse_network(args[0])
         except Exception as e:
             print(f"Error: {e}")
             show_help()
             return
+
     else:
-        show_help()                                                            
+        show_help()
         return
 
     try:
-        online_hosts = scan_network(network)                                   
-        print("\nOnline hosts:")                                              
-        for host in sorted(online_hosts, key=lambda x: tuple(map(int, x.split('.')))):
-            print(host)                                                       
+        online_hosts = scan_network(network)
+
+        print("\nOnline hosts:")
+
+        for host in sorted(
+            online_hosts,
+            key=lambda x: tuple(map(int, x.split('.')))
+        ):
+            print(host)
+
     except KeyboardInterrupt:
-        print("\nScan interrupted by user.")                                   
+        print("\nScan interrupted by user.")
+
+
 if __name__ == "__main__":
     main()
