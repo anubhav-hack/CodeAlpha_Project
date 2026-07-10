@@ -41,7 +41,7 @@ The project was created for the **CodeAlpha Secure Coding Review** task. Along w
 Clone the repository
 
 ```bash
-git clone pl
+git clone https://github.com/anubhav-hack/CodeAlpha_Project/tree/main/Secure_Code_Review_Library
 ```
 
 ### Step 2
