@@ -1,0 +1,9 @@
+B101,Python Programming,Guido van Rossum,5,Available
+B102,Java Programming,James Gosling,3,Available
+B103,C Programming,Dennis Ritchie,4,Issued
+B104,Data Structures,Mark Allen Weiss,6,Available
+B105,Operating System,Abraham Silberschatz,2,Available
+B106,Computer Networks,Andrew S. Tanenbaum,7,Available
+B107,Database Management System,Raghu Ramakrishnan,5,Issued
+B108,Artificial Intelligence,Stuart Russell,3,Available
+
